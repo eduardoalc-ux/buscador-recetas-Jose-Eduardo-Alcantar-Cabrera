@@ -1,0 +1,44 @@
+/* === Estilos personalizados === */
+
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+/* Título principal */
+h2 {
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+/* Tarjeta del formulario */
+.card {
+    background-color: rgba(255,255,255,0.15);
+    backdrop-filter: blur(8px);
+    border-radius: 15px;
+    border: none;
+}
+
+/* Select */
+select {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* Botones */
+button,
+.btn {
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
